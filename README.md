@@ -6,15 +6,15 @@ This project focuses on building a predictive model for diabetes diagnosis using
 
 ### Data Preparation
 
-Missing values (represented as zeros in some features) were identified and imputed.
+- Missing values (represented as zeros in some features) were identified and imputed.
 
-Data cleaning ensured consistent feature representation for analysis.
+- Data cleaning ensured consistent feature representation for analysis.
 
 ### Exploratory Data Analysis (EDA)
 
-Statistical summaries and correlation coefficients were computed to understand feature distributions and relationships.
+- Statistical summaries and correlation coefficients were computed to understand feature distributions and relationships.
 
-Strong correlation observed between glucose levels, BMI, and diabetes outcome.
+- Strong correlation observed between glucose levels, BMI, and diabetes outcome.
 
 ### Feature Engineering
 
